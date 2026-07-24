@@ -1,0 +1,17 @@
+[project]
+name = "research-engine"
+version = "0.1.0"
+description = "Self-operating research engine: selects and runs research problems."
+readme = "README.md"
+authors = [
+    { name = "bxue-l2", email = "bxue@eigenlabs.org" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+research-engine = "research_engine:_run"
+
+[build-system]
+requires = ["uv_build>=0.11.19,<0.12.0"]
+build-backend = "uv_build"
